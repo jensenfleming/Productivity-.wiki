@@ -1,7 +1,7 @@
 Table of Contents:
-- [Computer Shortcuts]()
-- [Chrome Shortcuts](
-- [Gmail Shortcuts](
+- [Computer Shortcuts](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#computer-shortcuts)
+- [Chrome Shortcuts](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#chrome-shortcuts)
+- [Gmail Shortcuts](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#gmail-shortcuts)
 - [Slack Main Shortcuts](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#main-shortcuts-cmd-)
 - [Helpful Slack Commands](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#helpful-slack-commands)
 - [Slack Reminders](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#reminders-slacks-best-kept-secret)
