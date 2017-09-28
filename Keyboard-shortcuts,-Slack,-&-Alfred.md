@@ -58,6 +58,11 @@ _Make sure your keyboard shortcuts are toggled on in settings_
 
 # Slack
 
+Let's quickly clarify the differences between `@here` and `@channel`.
+`@here` notifys EVERYONE in a channel that is in that channel and currently active (aka green dot)
+`@channel` notifies EVERYONE in a channel, whether or not they are online. (AKA every.single.person)
+`@everyone` same as `@channel`
+
 -----
 ## [Main shortcuts](https://get.slack.help/hc/en-us/articles/201374536-Slack-keyboard-shortcuts) `cmd` `/`
 | Action | Keyboard Shortcut | Ect. |
