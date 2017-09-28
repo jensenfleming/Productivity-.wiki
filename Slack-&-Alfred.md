@@ -1,3 +1,14 @@
+Table of Contents:
+- Slack Main Shortcuts
+- Helpful Slack Commands
+- Message Reminders
+- Manage Reminders
+- To Do List
+- Great Slash Commands
+- Alfred SetUp
+- Create an Alfred Web Search
+- Other Great Alfred Commands
+
 
 # Let's start with Slack
 
