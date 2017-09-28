@@ -1,8 +1,7 @@
 Table of Contents:
 - [Slack Main Shortcuts](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#main-shortcuts-cmd-)
 - [Helpful Slack Commands](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#helpful-slack-commands)
-- [Message Reminders](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#message-reminders)
-- [Manage Reminders[(https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#manage-reminders)
+- [Slack Reminders](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#reminders-slacks-best-kept-secret)
 - [To Do List](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#to-do-list)
 - [Great Slash Commands](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#other-slash-commands)
 - [Alfred SetUp](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#alfred-app)
