@@ -42,6 +42,7 @@ I just want to start with a few basic shortcuts that will save you time and sani
 
 ## Gmail Shortcuts
 _Make sure your keyboard shortcuts are toggled on in settings_
+
 | Action | Keyboard Shortcut |
 |---|---|
 | Compose | `c`| 
