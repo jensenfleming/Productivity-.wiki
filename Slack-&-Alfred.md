@@ -1,13 +1,13 @@
 Table of Contents:
-- Slack Main Shortcuts
-- Helpful Slack Commands
-- Message Reminders
-- Manage Reminders
-- To Do List
-- Great Slash Commands
-- Alfred SetUp
-- Create an Alfred Web Search
-- Other Great Alfred Commands
+- [Slack Main Shortcuts](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#main-shortcuts-cmd-)
+- [Helpful Slack Commands](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#helpful-slack-commands)
+- [Message Reminders](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#message-reminders)
+- [Manage Reminders[(https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#manage-reminders)
+- [To Do List](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#to-do-list)
+- [Great Slash Commands](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#other-slash-commands)
+- [Alfred SetUp](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#alfred-app)
+- [Create an Alfred Web Search](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#set-up-a-web-search)
+- [Other Great Alfred Commands](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#many-alfred-commands)
 
 
 # Let's start with Slack
