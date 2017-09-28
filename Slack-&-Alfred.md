@@ -1,4 +1,7 @@
 Table of Contents:
+- [Computer Shortcuts]()
+- [Chrome Shortcuts](
+- [Gmail Shortcuts](
 - [Slack Main Shortcuts](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#main-shortcuts-cmd-)
 - [Helpful Slack Commands](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#helpful-slack-commands)
 - [Slack Reminders](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#reminders-slacks-best-kept-secret)
@@ -37,7 +40,20 @@ I just want to start with a few basic shortcuts that will save you time and sani
 | Toggle tabs left | `cmd` `option` `left arrow`| 
 | open link in new tab | `cmd` `click`| 
 
+## Gmail Shortcuts
+_Make sure your keyboard shortcuts are toggled on in settings_
+| Action | Keyboard Shortcut |
+|---|---|
+| Compose | `c`| 
+| Mark as Unread | `shift` `u`| 
+| Archive | `e`|
+| Delete | `#`|  
+| Reply All | `a`| 
+| Forward | `f`| 
+| Next Convo | `j`| 
+| Previous Convo | `k`|
 
+💡 TIP! if you are in the gmail window (or many other windows do this) do a `?` and it will give you more!
 
 # Slack
 
