@@ -8,8 +8,38 @@ Table of Contents:
 - [Create an Alfred Web Search](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#set-up-a-web-search)
 - [Other Great Alfred Commands](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#many-alfred-commands)
 
+# General Computer/Chrome/Gmail shortcuts
+I just want to start with a few basic shortcuts that will save you time and sanity
 
-# Let's start with Slack
+## Computer Shortcuts
+| Action | Keyboard Shortcut |
+|---|---|
+| Switch between apps | `cmd` `tab`| 
+| Switch between apps x2+ | `cmd` `tab` `tab` +|
+| Switch between windows | `cmd` `~`|  
+| Screenshot selection | `cmd` `shift` `4`|
+| Screenshot page | `cmd` `shift` `4` `space`|
+| Zoom in text | `cmd` `+`|  
+| Zoom out text | `cmd` `-`| 
+
+## Chrome Shortcuts
+| Action | Keyboard Shortcut |
+|---|---|
+| New window | `cmd` `n`| 
+| New incognito window | `cmd` `shift` `n`| 
+| Close Current Window | `cmd` `shift` `w`| 
+| New Tab | `cmd` `T`| 
+| Close Current Tab | `cmd` `w`| 
+| Open last closed tab | `cmd` `shift` `t`| 
+| Toggle tabs right | `cmd` `shift` `]`| 
+| Toggle tabs left | `cmd` `shift` `[`| 
+| Toggle tabs right | `cmd` `option` `right arrow`| 
+| Toggle tabs left | `cmd` `option` `left arrow`| 
+| open link in new tab | `cmd` `click`| 
+
+
+
+# Slack
 
 -----
 ## [Main shortcuts](https://get.slack.help/hc/en-us/articles/201374536-Slack-keyboard-shortcuts) `cmd` `/`
