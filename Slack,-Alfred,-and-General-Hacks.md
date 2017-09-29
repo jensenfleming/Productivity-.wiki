@@ -146,7 +146,19 @@ There are a lot of slash commands, that you can view in the 🔗 ☝️ . I'm no
 | Start a Bluejeans | `/ bluejeans` meeting-name |
 | Start a Hangouts | `/ hangout` |
 
-*[For fun, you can create a custom emoji!!!](https://get.slack.help/hc/en-us/articles/206870177-Create-custom-emoji)
+*[You can also create a custom emoji!!!](https://get.slack.help/hc/en-us/articles/206870177-Create-custom-emoji)
+
+## Slack Bots!
+
+You can find a list of [already Andela Approved Slack bots](https://andela.slack.com/apps/category/approved). If you find one you want to use, that is not on that list, you can put in a request from that page. 
+
+Some basic ones: 
+
+Todo Bot - create a todo list and reminders with that list
+Polly - create a poll... (can be recurring)
+Standuply - automate standups
+Uber - call an uber from slack (I have not personally used this one)
+Troops - Search/edit salesforce
 
 ----
 
