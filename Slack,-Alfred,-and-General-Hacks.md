@@ -57,6 +57,8 @@ _Make sure your keyboard shortcuts are toggled on in settings_
 💡 TIP! if you are in the gmail window (or many other windows do this) do a `?` and it will give you more!
 
 # Slack
+Please read [this blog post](https://www.fastcompany.com/40402380/i-work-at-slack-heres-how-i-use-it-to-manage-my-workday) for inspiration! 
+
 
 Let's quickly clarify the differences between `@here` and `@channel`.
 `@here` notifys EVERYONE in a channel that is in that channel and currently active (aka green dot)
