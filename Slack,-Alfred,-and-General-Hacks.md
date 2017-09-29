@@ -158,12 +158,12 @@ You can find a list of [already Andela Approved Slack bots](https://andela.slack
 
 Some basic ones: 
 
-Todo Bot - create a todo list and reminders with that list
-Polly - create a poll... (can be recurring)
-Standuply - automate standups
-Uber - call an uber from slack (I have not personally used this one)
-Troops - Search/edit salesforce
-Google Calendar - Get a morning agenda or alerts before meetings, changes, etc
+- Todo Bot: create a todo list and reminders with that list
+- Polly: create a poll... (can be recurring)
+- Standuply: automate standups
+- Uber: call an uber from slack (I have not personally used this one)
+- Troops: Search/edit salesforce
+- Google Calendar: Get a morning agenda or alerts before meetings, changes, etc
 
 ----
 
