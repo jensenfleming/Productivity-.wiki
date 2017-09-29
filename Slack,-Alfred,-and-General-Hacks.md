@@ -159,6 +159,7 @@ Polly - create a poll... (can be recurring)
 Standuply - automate standups
 Uber - call an uber from slack (I have not personally used this one)
 Troops - Search/edit salesforce
+Google Calendar - Get a morning agenda or alerts before meetings, changes, etc
 
 ----
 
