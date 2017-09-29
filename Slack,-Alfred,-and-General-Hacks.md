@@ -1,3 +1,5 @@
+This is an editble, and everchanging document. Please contribute! 
+
 Table of Contents:
 - [Computer Shortcuts](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#computer-shortcuts)
 - [Chrome Shortcuts](https://github.com/jensenfleming/Productivity-/wiki/Slack-&-Alfred#chrome-shortcuts)
